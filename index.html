@@ -3,61 +3,65 @@
 <head>
     <meta charset="UTF-8">
     <title>Mi Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-    <!-- Header: contiene el título principal y navegación -->
-    <header>
-        <h1>Gabriel Ortino</h1> <!-- h1 se usa para el título principal del sitio -->
-        
-        <!-- Nav: menú de navegación -->
-        <nav>
-            <ul>
-                <!-- ul y li se usan para listas de navegación -->
-                <li><a href="#inicio">Inicio</a></li>
-                <li><a href="#sobre-mi">Sobre mí</a></li>
-                <li><a href="#proyectos">Proyectos</a></li>
-                <li><a href="#contacto">Contacto</a></li>
-            </ul>
-        </nav>
-    </header>
+<header>
+    <h1>Gabriel Ortino</h1>
 
-    <!-- Main: contenido principal del sitio -->
-    <main>
+    <nav>
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#sobre-mi">Sobre mí</a></li>
+            <li><a href="#proyectos">Proyectos</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+</header>
 
-        <!-- Section: agrupa contenido relacionado -->
-        <section id="inicio">
-            <h2>Inicio</h2>
-            <p>Bienvenido a mi portfolio.</p>
-        </section>
+<main class="contenedor">
 
-        <section id="sobre-mi">
-            <h2>Sobre mí</h2>
-            <p>Soy desarrollador en formación.</p>
-        </section>
+    <section id="inicio">
+        <h2>Inicio</h2>
+        <p>Bienvenido a mi portfolio.</p>
+    </section>
 
-        <section id="proyectos">
-            <h2>Proyectos</h2>
+    <section id="sobre-mi">
+        <h2>Sobre mí</h2>
 
-            <!-- Article: contenido independiente -->
-            <article>
-                <h3>Proyecto 1</h3>
-                <p>proyecto de html.</p>
-            </article>
+        <p>
+            Soy desarrollador en formación. Me interesa el desarrollo web y la creación de interfaces modernas.
+        </p>
 
-        </section>
+        <figure>
+            <img src="292ef553-26db-4caf-b0fb-19db5478378d.jpg" class="foto-perfil" alt="Foto de Gabriel Ortino">
+            <figcaption>
+                Desarrollador y apasionado por la tecnología.
+            </figcaption>
+        </figure>
+    </section>
 
-        <section id="contacto">
-            <h2>Contacto</h2>
-            <p>Email: gabrielortino@yahoo.com.ar</p>
-        </section>
+    <section id="proyectos">
+        <h2>Proyectos</h2>
 
-    </main>
+        <article>
+            <h3>Proyecto 1</h3>
+            <p>Proyecto de HTML.</p>
+        </article>
 
-    <!-- Footer: pie de página -->
-    <footer>
-        <p>© 2026 - Todos los derechos reservados</p>
-    </footer>
+    </section>
+
+    <section id="contacto">
+        <h2>Contacto</h2>
+        <p>Email: gabrielortino@yahoo.com.ar</p>
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 - Todos los derechos reservados</p>
+</footer>
 
 </body>
 </html>
